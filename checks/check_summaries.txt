@@ -1,0 +1,6 @@
+PASS  All 11 scalar interval inputs contain the printed root bounds
+PASS  Six slope magnitudes, decimal allowance and A/B projection expression
+PASS  Both printed pivot maxima below -0.08316
+PASS  global printed margin below half the stated lower endpoint 1.2437004E-8
+PASS  inner printed margin below half the stated lower endpoint 1.3300526E-8
+PASS  66871 calls across the two covers in each complete run

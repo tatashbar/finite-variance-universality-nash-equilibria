@@ -1,0 +1,20 @@
+checking cover, local radius 0.00105, rho [0.75596193554645, 0.75596193555783]
+round 1: 1196 boxes, 2228 new vertices
+  vertex group at 0
+  vertex group at 250
+  vertex group at 500
+  vertex group at 750
+vertex upper requires subdivision: 0.148328519207 (plan 0.12530189422) at -0.2734375 0.880708633 1.00625772 l=0.3283714 r=-2.45 nodes=45
+  vertex group at 1000
+  vertex group at 1250
+  vertex group at 1500
+  vertex group at 1750
+  vertex group at 2000
+vertex upper requires subdivision: 2.91566585356 (plan -1.35657495962) at 0.46875 0 -2 l=0.20674547 r=2.3821304 nodes=21
+round 2: 3 boxes, 7 new vertices
+  vertex group at 0
+vertex upper requires subdivision: 0.898752449097 (plan -0.974038082752) at 0.46875 0.226387576 -1.7769256 l=0.21696737 r=2.2566636 nodes=31
+round 3: 1 boxes, 2 new vertices
+  vertex group at 0
+vertices 2237 (55297 integrals), depth 37, accepted 1197, exterior 41, local 29, unresolved 0, largest upper 0.138624545432996
+PASS: global inequality outside deferred triples.

@@ -1,0 +1,7 @@
+INNER deferred image: W [0.602105812294, 0.605453178079], X [-0.257416756065, -0.252731327921], |v-v*| < 0.00191124939978
+checking cover, local radius 0.00105, rho [0.75596193554645, 0.75596193555783]
+round 1: 145 boxes, 294 new vertices
+  vertex group at 0
+  vertex group at 250
+vertices 294 (11574 integrals), depth 10, accepted 145, exterior 0, local 0, unresolved 0, largest upper 0.138624544569474
+PASS: arbitrary thresholds outside the local interval on deferred triples.

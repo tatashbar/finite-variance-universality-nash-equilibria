@@ -1,0 +1,4 @@
+PASS  All six half-normal bin probabilities
+PASS  Outside the six bins, the score charge is below 0.0000027
+PASS  Elementary coefficient bounds and positive-part envelope
+PASS  L at mass up to 0.45 and over the full interval

@@ -1,0 +1,10 @@
+PASS  12 Student comparisons, 4 exponential comparisons and two mixture normalizations
+Tail second moment, rounded diagnostics
+B             Exp-1       t(2.1)        t(2.5)        t(2.9)        two scales    many scales
+1        0.67667642    0.9118694     0.83885254    0.82075577    0.78620356    0.80066952   
+4        0.17518662    0.79900421    0.47591226    0.330817      0.50000049    0.22306217   
+16       1.2005819e-5  0.69587322    0.24036155    0.097980475   0.49999871    0.10536569   
+256      1.607648e-107 0.52738843    0.060131272   0.0080974838  0.49393232    0.052303373  
+4096     8.3260611e-1773 0.39968573    0.015032858   0.00066779889 1.2301128e-7  0.034879354  
+1048576  6.8588292e-455380 0.22955917    0.00093955364 4.5418181e-6  1.5067792e-477509 0.020954123  
+PASS  monotonicity at all cutoffs and independent truncation lengths

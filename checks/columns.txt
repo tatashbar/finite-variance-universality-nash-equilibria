@@ -1,0 +1,11 @@
+case 1 allowed indices (zero based) (0, 1) x (0, 1)
+original 3, restricted 2, subgame 3
+rejected subgame support (0,) x (0,), profitable deviation gain 1/5
+completed 3, restricted 2, all score identities exact
+completed 5, restricted 2, all score identities exact
+case 2 allowed indices (zero based) (1, 2) x (0, 2)
+original 3, restricted 2, subgame 3
+rejected subgame support (1,) x (2,), profitable deviation gain 1/5
+completed 3, restricted 2, all score identities exact
+completed 3, restricted 2, all score identities exact
+PASS 2 rational games, 4 completions, pure and mixed strategies, all deviations

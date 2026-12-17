@@ -1,0 +1,60 @@
+Replaying the common multiplier checks in the selected output directory.
+PASS  All six half-normal bin probabilities
+PASS  Outside the six bins, the score charge is below 0.0000027
+PASS  Elementary coefficient bounds and positive-part envelope
+PASS  L at mass up to 0.45 and over the full interval
+B [0.51687164025, 0.51687164082]
+A [0.17239724181, 0.17239724364]
+T [0.23524421399, 0.23524421629]
+nu [0.83063284987, 0.83063285036]
+lam [0.34406157736, 0.34406157867]
+lambda range [0.34406157616, 0.34406157987]
+r range [-5.8452567048e-09, 5.8452566035e-09]
+derivatives < 1.009946 0.32123712 1.5521414
+derivatives < 2.1367192 3.0140381 14.33446
+rad 0
+[-0.519073,-0.519015] [0.035337,0.035368] [0.331164,0.331210] [-0.012192,-0.012146] 
+[0.035337,0.035368] [-0.710880,-0.710855] [0.385192,0.385222] [0.054777,0.054822] 
+[0.331164,0.331210] [0.385192,0.385222] [-1.458504,-1.458468] [-0.143824,-0.143777] 
+[-0.012192,-0.012146] [0.054777,0.054822] [-0.143824,-0.143777] [-0.111050,-0.110993] 
+max pivot -0.0922426604
+PASS
+lambda range [0.33981816433, 0.34830138139]
+r range [-0.011789917202, 0.011804065855]
+derivatives < 1.009946 0.32385227 1.6628394
+derivatives < 2.1427761 3.0428787 14.506576
+rad 0.002000001
+[-0.546255,-0.491832] [0.023016,0.047689] [0.313955,0.348419] [-0.019216,-0.005123] 
+[0.023016,0.047689] [-0.747497,-0.674238] [0.358391,0.412024] [0.044544,0.065055] 
+[0.313955,0.348419] [0.358391,0.412024] [-1.477421,-1.439551] [-0.152915,-0.134686] 
+[-0.019216,-0.005123] [0.044544,0.065055] [-0.152915,-0.134686] [-0.114112,-0.107930] 
+max pivot -0.0831683739
+PASS
+checking cover, local radius 0.00105, rho [0.75596193554645, 0.75596193555783]
+round 1: 1196 boxes, 2228 new vertices
+  vertex group at 0
+  vertex group at 250
+  vertex group at 500
+  vertex group at 750
+vertex upper requires subdivision: 0.148328519207 (plan 0.12530189422) at -0.2734375 0.880708633 1.00625772 l=0.3283714 r=-2.45 nodes=45
+  vertex group at 1000
+  vertex group at 1250
+  vertex group at 1500
+  vertex group at 1750
+  vertex group at 2000
+vertex upper requires subdivision: 2.91566585356 (plan -1.35657495962) at 0.46875 0 -2 l=0.20674547 r=2.3821304 nodes=21
+round 2: 3 boxes, 7 new vertices
+  vertex group at 0
+vertex upper requires subdivision: 0.898752449097 (plan -0.974038082752) at 0.46875 0.226387576 -1.7769256 l=0.21696737 r=2.2566636 nodes=31
+round 3: 1 boxes, 2 new vertices
+  vertex group at 0
+vertices 2237 (55297 integrals), depth 37, accepted 1197, exterior 41, local 29, unresolved 0, largest upper 0.138624545432996
+PASS: global inequality outside deferred triples.
+INNER deferred image: W [0.602105812294, 0.605453178079], X [-0.257416756065, -0.252731327921], |v-v*| < 0.00191124939978
+checking cover, local radius 0.00105, rho [0.75596193554645, 0.75596193555783]
+round 1: 145 boxes, 294 new vertices
+  vertex group at 0
+  vertex group at 250
+vertices 294 (11574 integrals), depth 10, accepted 145, exterior 0, local 0, unresolved 0, largest upper 0.138624544569474
+PASS: arbitrary thresholds outside the local interval on deferred triples.
+All added numerical certificates agree with the recorded summaries.

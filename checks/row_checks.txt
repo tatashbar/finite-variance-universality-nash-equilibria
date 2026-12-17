@@ -1,0 +1,6 @@
+PASS  conditional sign means and Jensen 2354/243 215/32
+PASS  expected maxima after clipping 215/32 207/32 187/32 81/16 31/8 75/32
+PASS  crossing prefixes 6 probability 617/729
+PASS  crossing prefixes 1 probability 1
+PASS  translated radial tests 180
+PASS  165 binomial bounds
