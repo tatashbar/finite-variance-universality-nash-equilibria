@@ -2,8 +2,10 @@
 
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
-Tohid Atashbar. Version 1.1, 17 December 2026. Not yet peer reviewed.
+Tohid Atashbar. Version 1.2, 18 December 2026. Not yet peer reviewed.
 DOI: https://doi.org/10.5281/zenodo.25362771 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25365415 . Version 1.0: https://doi.org/10.5281/zenodo.25362772
+
+Changes in version 1.2: the abstract, the related-work part of the introduction and the reference list name the fifth text of the series, "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20" (version 1.0), and cite "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games" in version 1.4 and "Payoff Correlation and the Typical Number of Nash Equilibria" in version 1.3. There is no change in the mathematics, the programs or the results.
 
 Changes in version 1.1: the abstract, the related-work part of the introduction and the reference list name the other three texts of the series with version and DOI: "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games" (version 1.2), "Payoff Correlation and the Typical Number of Nash Equilibria" (version 1.1, now cited by its DOI instead of its GitHub address) and the new text "Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range" (version 1.0). There is no change in the mathematics, the programs or the results.
 
@@ -19,7 +21,7 @@ A paper (`paper/finite_variance_universality_nash_equilibria.pdf`, with its LaTe
 
 ## What the paper proves
 
-Let N_n count all exact pure and mixed Nash equilibria of an n by n bimatrix game whose 2n^2 payoffs are independent draws from a fixed absolutely continuous law F with mean zero and variance one. Statement numbers are those of version 1.1 (the same as in version 1.0).
+Let N_n count all exact pure and mixed Nash equilibria of an n by n bimatrix game whose 2n^2 payoffs are independent draws from a fixed absolutely continuous law F with mean zero and variance one. Statement numbers are those of version 1.2 (the same as in versions 1.0 and 1.1).
 
 1. **Theorem 13 (recovery without a count hypothesis)** and **Corollary 2 (exact comparison for diffuse directions).** A two-sided comparison between (1/n) log N_n and a smoothed integral without tangent determinants, in normalized mean as the smoothing vanishes. It uses only a second moment beyond absolute continuity, requires no prior lower bound on the number of equilibria, and holds even when every higher absolute moment is infinite (with Theorem 3 on the tangent determinants, Lemma 16 on the truncated second-moment comparison and Proposition 15 on the upper tail). *Status: proved in the text; uses none of the Gaussian inputs.*
 2. **Theorem 1 (finite-variance universality).** (1/n) log N_n converges to s_*, with 0.27724911574 < s_* < 0.27724911592, in probability, in every finite L^q and almost surely under any coupling across sizes; Pr{L_n > s_* + a} <= e^{-c_a n} and Pr{L_n < s_* - a} <= e^{-c'_a n^{1/17}} for large n. *Status: proved given results of the Gaussian paper (its Lemma 4, Theorems 5 and 6, its exterior bounds, the quadrature error bounds of its Sections 7.4-7.6, and Theorem 8 in the localized form given by its proof, Lemma 18 here) and the computer-assisted Lemma 21 of this paper, under the arithmetic model stated in Section 1.1.*
@@ -31,9 +33,10 @@ The constant s_* and the support fraction p_* are those of the Gaussian paper; M
 
 ## Related texts
 
-- **The Typical Number of Nash Equilibria in Gaussian Bimatrix Games** (independent Gaussian payoffs; computer-assisted proof that the typical rate is s_*), version 1.2: https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games , DOI https://doi.org/10.5281/zenodo.25341317 (all versions).
-- **Payoff Correlation and the Typical Number of Nash Equilibria** (Gaussian payoffs correlated within each cell; the typical rate for small correlations under the strict comparisons proved in the Gaussian paper), version 1.1: https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria , DOI https://doi.org/10.5281/zenodo.25363143 (all versions).
+- **The Typical Number of Nash Equilibria in Gaussian Bimatrix Games** (independent Gaussian payoffs; computer-assisted proof that the typical rate is s_*), version 1.4: https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games , DOI https://doi.org/10.5281/zenodo.25341317 (all versions).
+- **Payoff Correlation and the Typical Number of Nash Equilibria** (Gaussian payoffs correlated within each cell; the typical rate for small correlations under the strict comparisons proved in the Gaussian paper), version 1.3: https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria , DOI https://doi.org/10.5281/zenodo.25363143 (all versions).
 - **Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range** (Gaussian payoffs correlated within each cell; the normalized logarithm of the count concentrates around its mean uniformly over all correlations in [-1,1], including identical payoffs and zero sum; convergence of the means is not proved), version 1.0: https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games , DOI https://doi.org/10.5281/zenodo.25365353 (all versions).
+- **The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation -9/20** (Gaussian payoffs of within-cell correlation -9/20; computer-assisted proof that (1/n) log N_n converges almost surely to a constant in (0.1981269210, 0.1981269238), and the same identification on an open interval of correlations about -9/20 whose length is not computed), version 1.0: https://github.com/tatashbar/typical-number-nash-equilibria-correlation-minus-9-20 , DOI https://doi.org/10.5281/zenodo.25370097 (all versions).
 
 ## Programs
 
@@ -85,7 +88,7 @@ Recorded run: x86-64 Linux, Python 3.12, g++ 14.2.0 with C++17 and OpenMP, six t
 
 ## Citation
 
-Tohid Atashbar (2026). Finite-Variance Universality for the Typical Number of Nash Equilibria. Version 1.1, 17 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
+Tohid Atashbar (2026). Finite-Variance Universality for the Typical Number of Nash Equilibria. Version 1.2, 18 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
 
 ## How this work was carried out
 

@@ -7,8 +7,8 @@
 \usepackage[hidelinks,hyperfootnotes=false,pdftitle={Finite-Variance Universality for the Typical Number of Nash Equilibria},pdfauthor={Tohid Atashbar}]{hyperref}
 \DeclareTextCommandDefault{\textasteriskcentered}{\ensuremath{*}}
 \DeclareTextCommandDefault{\textbullet}{\ensuremath{\bullet}}
-\newcommand{\paperversion}{1.1}
-\newcommand{\paperdate}{17 December 2026}
+\newcommand{\paperversion}{1.2}
+\newcommand{\paperdate}{18 December 2026}
 \newcommand{\repourl}{https://github.com/tatashbar/finite-variance-universality-nash-equilibria}
 \makeatletter
 \renewcommand{\@fnsymbol}[1]{\ensuremath{\ifcase#1\or *\or \dagger\or \ddagger\else\@ctrerr\fi}}
@@ -28,7 +28,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}\lefthyphenmin=2 \righthyphenmin=3
-Let $N_n$ count all exact pure and mixed Nash equilibria of an $n$ by $n$ bimatrix game whose $2n^2$ payoffs are independent draws from a fixed absolutely continuous law $F$ with mean zero and variance one. We prove a two-sided comparison between the normalized logarithm of $N_n$ and a smoothed integral without tangent determinants. The comparison uses only a second moment beyond absolute continuity and requires no prior lower bound on the number of equilibria. The key estimate controls the loss in log count caused by one payoff row. A random subset of its coordinates brings a large family of constraints close to their targets. Interpolation on the remaining coordinates controls the probability that their combined weight is very small. The resulting recovery estimate and a truncated second-moment comparison apply even when every higher absolute moment is infinite. Combined with results of our paper ``The Typical Number of Nash Equilibria in Gaussian Bimatrix Games'' (version 1.2, doi:10.5281/zenodo.25341317), which gives a computer-assisted proof that the typical rate for independent Gaussian payoffs is $s_*$ (we use its Lemma~4, Theorems~5 and~6, its exterior bounds, the quadrature error bounds of its Sections~7.4--7.6, and Theorem~8 in the localized form given by its proof), and with a computer-assisted inequality verified here, we obtain $n^{-1}\log N_n\to s_*$ almost surely, with $0.27724911574<s_*<0.27724911592$. The convergence holds under every coupling across sizes. When a game is drawn first and then one of its equilibria is chosen uniformly, the common support fraction tends to $0.30350612\ldots$. We also identify the joint limiting empirical law of activity, strategy weights and scores. Gaussian payoffs correlated within each cell are treated in our companion text ``Payoff Correlation and the Typical Number of Nash Equilibria'' (version 1.1, doi:10.5281/zenodo.25363143), where the typical rate is identified for small correlations under the strict comparisons proved in the Gaussian paper. In our text ``Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range'' (version 1.0, doi:10.5281/zenodo.25365353) we prove, for the same correlated payoffs, that the normalized logarithm of the count concentrates around its mean uniformly over all correlations in $[-1,1]$, including identical payoffs and zero sum; that text does not prove that the means converge. Neither this paper nor the Gaussian paper has yet been peer reviewed.
+Let $N_n$ count all exact pure and mixed Nash equilibria of an $n$ by $n$ bimatrix game whose $2n^2$ payoffs are independent draws from a fixed absolutely continuous law $F$ with mean zero and variance one. We prove a two-sided comparison between the normalized logarithm of $N_n$ and a smoothed integral without tangent determinants. The comparison uses only a second moment beyond absolute continuity and requires no prior lower bound on the number of equilibria. The key estimate controls the loss in log count caused by one payoff row. A random subset of its coordinates brings a large family of constraints close to their targets. Interpolation on the remaining coordinates controls the probability that their combined weight is very small. The resulting recovery estimate and a truncated second-moment comparison apply even when every higher absolute moment is infinite. Combined with results of our paper ``The Typical Number of Nash Equilibria in Gaussian Bimatrix Games'' (version 1.4, doi:10.5281/zenodo.25341317), which gives a computer-assisted proof that the typical rate for independent Gaussian payoffs is $s_*$ (we use its Lemma~4, Theorems~5 and~6, its exterior bounds, the quadrature error bounds of its Sections~7.4--7.6, and Theorem~8 in the localized form given by its proof), and with a computer-assisted inequality verified here, we obtain $n^{-1}\log N_n\to s_*$ almost surely, with $0.27724911574<s_*<0.27724911592$. The convergence holds under every coupling across sizes. When a game is drawn first and then one of its equilibria is chosen uniformly, the common support fraction tends to $0.30350612\ldots$. We also identify the joint limiting empirical law of activity, strategy weights and scores. Gaussian payoffs correlated within each cell are treated in our companion text ``Payoff Correlation and the Typical Number of Nash Equilibria'' (version 1.3, doi:10.5281/zenodo.25363143), where the typical rate is identified for small correlations under the strict comparisons proved in the Gaussian paper. In our text ``Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range'' (version 1.0, doi:10.5281/zenodo.25365353) we prove, for the same correlated payoffs, that the normalized logarithm of the count concentrates around its mean uniformly over all correlations in $[-1,1]$, including identical payoffs and zero sum; that text does not prove that the means converge. For Gaussian payoffs of within-cell correlation $-9/20$, our text ``The Typical Number of Nash Equilibria in Gaussian Bimatrix Games at Correlation $-9/20$'' (version 1.0, doi:10.5281/zenodo.25370097) identifies the typical rate with computer assistance, as a constant in $(0.1981269210,0.1981269238)$, and on an open interval of correlations about $-9/20$ of unspecified length. Neither this paper nor the Gaussian paper has yet been peer reviewed.
 \end{abstract}
 
 \noindent\textit{Keywords.} Random bimatrix games, exact Nash equilibria, universality, heavy tails, logarithmic counts, game-first selection. \par\smallskip\noindent\textit{JEL classification.} C72.
@@ -163,7 +163,7 @@ following inputs. Items 1 to 3 are results proved in the Gaussian
 paper \cite{gauss}, item 3 in the localized form that its proof gives
 (Lemma~\ref{lem:loc}); that paper, like this one, has not yet been
 peer reviewed. Item 4 concerns the computer-assisted steps.
-All Gaussian theorem numbers refer to version 1.2 of \cite{gauss}.
+All Gaussian theorem numbers refer to version 1.4 of \cite{gauss}.
 
 \begin{enumerate}
 \item We use the scalar identities, the root enclosure and contraction
@@ -348,12 +348,17 @@ the second moment. The sharper typical
 rate in \cite{gauss} uses a separate Gaussian argument. Our companion
 text \cite{corr} varies the correlation within
 each payoff pair. Its local limit theorem for the typical count at small correlations
-(\cite{corr}, version~1.1) uses comparisons proved in \cite{gauss},
+(\cite{corr}, version~1.3) uses comparisons proved in \cite{gauss},
 while its expected-count formula covers the full range. Our text
 \cite{conc} treats the same correlated model and proves that the
 normalized logarithm of the count concentrates around its mean
 uniformly over all correlations in $[-1,1]$, including identical
 payoffs and zero sum; it does not prove that the means converge.
+Our text \cite{minus} proves with computer assistance that, for
+Gaussian payoffs of within-cell correlation $-9/20$, $n^{-1}\log N_n$
+converges almost surely to a constant in $(0.1981269210,0.1981269238)$,
+and that the same identification holds on an open interval of
+correlations about $-9/20$ whose length is not computed.
 
 The proof here uses the Lindeberg comparison principle \cite{chat}.
 Nakajima and Sun \cite{ns} prove that the threshold and free energy of
@@ -3344,7 +3349,7 @@ Theorem~\ref{thm:select} require no extra moment. Correlation of
 payoffs within a cell is a separate change of model.
 \section{How this work was carried out}\label{sec:howdone}
 
-{\sloppy The modeling work in this paper was carried out by the author with the use of two AI systems, Astra~6.3 (OpenAI) and Claude Fable~5.2 (Anthropic), along with his own AI modeling tool, Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments separately and corrected them where needed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
+{\sloppy The modeling work in this paper was carried out by the author with the use of two AI systems, \mbox{Astra~6.3} (OpenAI) and \mbox{Claude Fable~5.2} (Anthropic), along with his own AI modeling tool, Economic Modeling Studio (``The Studio''), \url{https://github.com/tatashbar/Economic-Modeling-Studio}, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the AI systems were used to derive and check the proofs, to write the programs, to run the computations and to draft the text. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments separately and corrected them where needed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.\par}
 
 \textbf{Status of the claims:} \emph{Proved in the text, using none of the inputs of Section~\ref{sec:inputs}:} Theorem~\ref{thm:det}; Lemma~\ref{lem:spread} and Corollary~\ref{cor:maskspread}; Lemmas~\ref{lem:width}, \ref{lem:crossing} and~\ref{lem:fiber}; Propositions~\ref{prop:fiberrow} and~\ref{prop:all}; Lemmas~\ref{lem:continuity} and~\ref{lem:neg}; Theorem~\ref{thm:recover}; Propositions~\ref{prop:mom} and~\ref{prop:logtail}; Lemma~\ref{lem:diffrep2}; Proposition~\ref{prop:subg}, under its subgaussian hypothesis; Corollary~\ref{cor:diff}; and Corollary~\ref{cor:separate}, an implication whose hypotheses take the place of the inputs. \emph{Proved given results of the Gaussian paper \cite{gauss}:} Lemma~\ref{lem:loc}, from the proof of \cite[Theorem~8]{gauss} with \cite[Lemma~4, Theorems~5 and~6]{gauss}; Proposition~\ref{prop:lower} and Corollary~\ref{cor:stretched}, which use Lemma~\ref{lem:loc}. \emph{Proved with computer assistance:} Lemma~\ref{lem:shared}, the common multipliers for all row thresholds (\texttt{local\_shared.cpp} for Appendix~\ref{sec:local}; \texttt{cover.cpp} with \texttt{upperquad.hpp} and \texttt{check\_tail\_constants.py} for Appendix~\ref{sec:global}), under the arithmetic model of item 4 of Section~\ref{sec:inputs}. \emph{Deduced in the text from these results and from items 1 to 4 of Section~\ref{sec:inputs}:} Theorems~\ref{thm:main}, \ref{thm:bulk2}, \ref{thm:select} and~\ref{thm:strong}, Corollaries~\ref{cor:refresh} and~\ref{cor:variance}, Proposition~\ref{prop:wp} and Corollary~\ref{cor:wpweak} (under their tail hypotheses). \emph{Tests and diagnostics only, not proofs:} the two-action check, the exact finite examples and the tail table of Section~\ref{sec:checks} (\texttt{two\_actions.py}, \texttt{row\_checks.py}, \texttt{columns.py}, \texttt{tail\_checks.py}), and the cross-check of printed inputs and margins (\texttt{check\_summaries.py}).
 
@@ -3757,16 +3762,15 @@ Version 1.0, 15 December 2026.
 
 \bibitem{gauss}
 T. Atashbar. \emph{The Typical Number of Nash Equilibria in Gaussian
-Bimatrix Games}. Version 1.2, 17 December 2026.
-\href{https://doi.org/10.5281/zenodo.25363378}{doi:10.5281/zenodo.25363378}
-(all versions:
-\href{https://doi.org/10.5281/zenodo.25341317}{doi:10.5281/zenodo.25341317}).
-\href{https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games/tree/v1.2}{Source and verification programs}.
+Bimatrix Games}. Version 1.4, 18 December 2026.
+\href{https://doi.org/10.5281/zenodo.25341317}{doi:10.5281/zenodo.25341317}
+(all versions).
+\href{https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games/tree/v1.4}{Source and verification programs}.
 
 \bibitem{corr}
 T. Atashbar. \emph{Payoff Correlation and the Typical Number of Nash
-Equilibria}. Version 1.1, 17 December 2026.
-\href{https://doi.org/10.5281/zenodo.25364507}{doi:10.5281/zenodo.25364507}
+Equilibria}. Version 1.3, 18 December 2026.
+\href{https://doi.org/10.5281/zenodo.25370207}{doi:10.5281/zenodo.25370207}
 (all versions:
 \href{https://doi.org/10.5281/zenodo.25363143}{doi:10.5281/zenodo.25363143}).
 
@@ -3776,6 +3780,14 @@ Gaussian Bimatrix Games Across the Full Correlation Range}. Version 1.0, 17 Dece
 \href{https://doi.org/10.5281/zenodo.25365353}{doi:10.5281/zenodo.25365353}
 (all versions).
 \href{https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games}{Source and programs}.
+
+\bibitem{minus}
+T. Atashbar. \emph{The Typical Number of Nash Equilibria in Gaussian
+Bimatrix Games at Correlation $-9/20$}. Version 1.0, 18 December 2026.
+\href{https://doi.org/10.5281/zenodo.25370098}{doi:10.5281/zenodo.25370098}
+(all versions:
+\href{https://doi.org/10.5281/zenodo.25370097}{doi:10.5281/zenodo.25370097}).
+\href{https://github.com/tatashbar/typical-number-nash-equilibria-correlation-minus-9-20}{Source and programs}.
 
 \bibitem{bvh}
 A. S. Bandeira and R. van Handel. Sharp nonasymptotic bounds on the
