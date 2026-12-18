@@ -3,7 +3,7 @@
 **Work in progress.** This text is still being revised. The latest version is always in this repository: check here for updates.
 
 Tohid Atashbar. Version 1.1, 17 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25362771 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25362772
+DOI: https://doi.org/10.5281/zenodo.25362771 (all versions). Version 1.1: https://doi.org/10.5281/zenodo.25365415 . Version 1.0: https://doi.org/10.5281/zenodo.25362772
 
 Changes in version 1.1: the abstract, the related-work part of the introduction and the reference list name the other three texts of the series with version and DOI: "The Typical Number of Nash Equilibria in Gaussian Bimatrix Games" (version 1.2), "Payoff Correlation and the Typical Number of Nash Equilibria" (version 1.1, now cited by its DOI instead of its GitHub address) and the new text "Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range" (version 1.0). There is no change in the mathematics, the programs or the results.
 
