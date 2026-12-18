@@ -7,7 +7,7 @@
 \usepackage[hidelinks,hyperfootnotes=false,pdftitle={Finite-Variance Universality for the Typical Number of Nash Equilibria},pdfauthor={Tohid Atashbar}]{hyperref}
 \DeclareTextCommandDefault{\textasteriskcentered}{\ensuremath{*}}
 \DeclareTextCommandDefault{\textbullet}{\ensuremath{\bullet}}
-\newcommand{\paperversion}{1.0}
+\newcommand{\paperversion}{1.1}
 \newcommand{\paperdate}{17 December 2026}
 \newcommand{\repourl}{https://github.com/tatashbar/finite-variance-universality-nash-equilibria}
 \makeatletter
@@ -24,11 +24,11 @@
 \setcounter{secnumdepth}{2}
 \title{Finite-Variance Universality for the Typical Number\\ of Nash Equilibria}
 \author{Tohid Atashbar\thanks{ORCID 0009-0006-9907-2777. The views expressed in this paper are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.}}
-\date{Version v\paperversion, \paperdate}
+\date{Version \paperversion, \paperdate}
 \begin{document}
 \maketitle
-\begin{abstract}
-Let $N_n$ count all exact pure and mixed Nash equilibria of an $n$ by $n$ bimatrix game whose $2n^2$ payoffs are independent draws from a fixed absolutely continuous law $F$ with mean zero and variance one. We prove a two-sided comparison between the normalized logarithm of $N_n$ and a smoothed integral without tangent determinants. The comparison uses only a second moment beyond absolute continuity and requires no prior lower bound on the number of equilibria. The key estimate controls the loss in log count caused by one payoff row. A random subset of its coordinates brings a large family of constraints close to their targets. Interpolation on the remaining coordinates controls the probability that their combined weight is very small. The resulting recovery estimate and a truncated second-moment comparison apply even when every higher absolute moment is infinite. Combined with results of our paper ``The Typical Number of Nash Equilibria in Gaussian Bimatrix Games'' (version 1.1, doi:10.5281/zenodo.25341317), which gives a computer-assisted proof that the typical rate for independent Gaussian payoffs is $s_*$ (we use its Lemma~4, Theorems~5 and~6, its exterior bounds, the quadrature error bounds of its Sections~7.4--7.6, and Theorem~8 in the localized form given by its proof), and with a computer-assisted inequality verified here, we obtain $n^{-1}\log N_n\to s_*$ almost surely, with $0.27724911574<s_*<0.27724911592$. The convergence holds under every coupling across sizes. When a game is drawn first and then one of its equilibria is chosen uniformly, the common support fraction tends to $0.30350612\ldots$. We also identify the joint limiting empirical law of activity, strategy weights and scores. Gaussian payoffs correlated within each cell are treated in our companion text ``Payoff Correlation and the Typical Number of Nash Equilibria'' (version 1.0, \url{https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria}), where the typical rate is identified for small correlations under the strict comparisons proved in the Gaussian paper. Neither this paper nor the Gaussian paper has yet been peer reviewed.
+\begin{abstract}\lefthyphenmin=2 \righthyphenmin=3
+Let $N_n$ count all exact pure and mixed Nash equilibria of an $n$ by $n$ bimatrix game whose $2n^2$ payoffs are independent draws from a fixed absolutely continuous law $F$ with mean zero and variance one. We prove a two-sided comparison between the normalized logarithm of $N_n$ and a smoothed integral without tangent determinants. The comparison uses only a second moment beyond absolute continuity and requires no prior lower bound on the number of equilibria. The key estimate controls the loss in log count caused by one payoff row. A random subset of its coordinates brings a large family of constraints close to their targets. Interpolation on the remaining coordinates controls the probability that their combined weight is very small. The resulting recovery estimate and a truncated second-moment comparison apply even when every higher absolute moment is infinite. Combined with results of our paper ``The Typical Number of Nash Equilibria in Gaussian Bimatrix Games'' (version 1.2, doi:10.5281/zenodo.25341317), which gives a computer-assisted proof that the typical rate for independent Gaussian payoffs is $s_*$ (we use its Lemma~4, Theorems~5 and~6, its exterior bounds, the quadrature error bounds of its Sections~7.4--7.6, and Theorem~8 in the localized form given by its proof), and with a computer-assisted inequality verified here, we obtain $n^{-1}\log N_n\to s_*$ almost surely, with $0.27724911574<s_*<0.27724911592$. The convergence holds under every coupling across sizes. When a game is drawn first and then one of its equilibria is chosen uniformly, the common support fraction tends to $0.30350612\ldots$. We also identify the joint limiting empirical law of activity, strategy weights and scores. Gaussian payoffs correlated within each cell are treated in our companion text ``Payoff Correlation and the Typical Number of Nash Equilibria'' (version 1.1, doi:10.5281/zenodo.25363143), where the typical rate is identified for small correlations under the strict comparisons proved in the Gaussian paper. In our text ``Concentration of the Number of Nash Equilibria in Gaussian Bimatrix Games Across the Full Correlation Range'' (version 1.0, doi:10.5281/zenodo.25365353) we prove, for the same correlated payoffs, that the normalized logarithm of the count concentrates around its mean uniformly over all correlations in $[-1,1]$, including identical payoffs and zero sum; that text does not prove that the means converge. Neither this paper nor the Gaussian paper has yet been peer reviewed.
 \end{abstract}
 
 \noindent\textit{Keywords.} Random bimatrix games, exact Nash equilibria, universality, heavy tails, logarithmic counts, game-first selection. \par\smallskip\noindent\textit{JEL classification.} C72.
@@ -163,7 +163,7 @@ following inputs. Items 1 to 3 are results proved in the Gaussian
 paper \cite{gauss}, item 3 in the localized form that its proof gives
 (Lemma~\ref{lem:loc}); that paper, like this one, has not yet been
 peer reviewed. Item 4 concerns the computer-assisted steps.
-All Gaussian theorem numbers refer to version 1.1 of \cite{gauss}.
+All Gaussian theorem numbers refer to version 1.2 of \cite{gauss}.
 
 \begin{enumerate}
 \item We use the scalar identities, the root enclosure and contraction
@@ -348,8 +348,12 @@ the second moment. The sharper typical
 rate in \cite{gauss} uses a separate Gaussian argument. Our companion
 text \cite{corr} varies the correlation within
 each payoff pair. Its local limit theorem for the typical count at small correlations
-(\cite{corr}, version~1.0) uses comparisons proved in \cite{gauss},
-while its expected-count formula covers the full range.
+(\cite{corr}, version~1.1) uses comparisons proved in \cite{gauss},
+while its expected-count formula covers the full range. Our text
+\cite{conc} treats the same correlated model and proves that the
+normalized logarithm of the count concentrates around its mean
+uniformly over all correlations in $[-1,1]$, including identical
+payoffs and zero sum; it does not prove that the means converge.
 
 The proof here uses the Lindeberg comparison principle \cite{chat}.
 Nakajima and Sun \cite{ns} prove that the threshold and free energy of
@@ -3753,16 +3757,25 @@ Version 1.0, 15 December 2026.
 
 \bibitem{gauss}
 T. Atashbar. \emph{The Typical Number of Nash Equilibria in Gaussian
-Bimatrix Games}. Version 1.1, 17 December 2026.
-\href{https://doi.org/10.5281/zenodo.25344063}{doi:10.5281/zenodo.25344063}
+Bimatrix Games}. Version 1.2, 17 December 2026.
+\href{https://doi.org/10.5281/zenodo.25363378}{doi:10.5281/zenodo.25363378}
 (all versions:
 \href{https://doi.org/10.5281/zenodo.25341317}{doi:10.5281/zenodo.25341317}).
-\href{https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games/tree/v1.1}{Source and verification programs}.
+\href{https://github.com/tatashbar/typical-number-nash-equilibria-gaussian-games/tree/v1.2}{Source and verification programs}.
 
 \bibitem{corr}
 T. Atashbar. \emph{Payoff Correlation and the Typical Number of Nash
-Equilibria}. Version 1.0, 2026.
-\url{https://github.com/tatashbar/payoff-correlation-typical-number-nash-equilibria}.
+Equilibria}. Version 1.1, 17 December 2026.
+\href{https://doi.org/10.5281/zenodo.25364507}{doi:10.5281/zenodo.25364507}
+(all versions:
+\href{https://doi.org/10.5281/zenodo.25363143}{doi:10.5281/zenodo.25363143}).
+
+\bibitem{conc}
+T. Atashbar. \emph{Concentration of the Number of Nash Equilibria in
+Gaussian Bimatrix Games Across the Full Correlation Range}. Version 1.0, 17 December 2026.
+\href{https://doi.org/10.5281/zenodo.25365353}{doi:10.5281/zenodo.25365353}
+(all versions).
+\href{https://github.com/tatashbar/concentration-number-nash-equilibria-gaussian-games}{Source and programs}.
 
 \bibitem{bvh}
 A. S. Bandeira and R. van Handel. Sharp nonasymptotic bounds on the
