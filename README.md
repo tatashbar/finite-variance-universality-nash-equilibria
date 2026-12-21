@@ -89,9 +89,9 @@ Recorded run: x86-64 Linux, Python 3.12, g++ 14.2.0 with C++17 and OpenMP, six t
 - No rate of convergence is claimed; the power 1/17 in the lower deviation bound is not claimed to be optimal. The proof is not machine-checked in full.
 - The results have not yet been peer reviewed.
 
-## Citation
+## How to cite
 
-Tohid Atashbar (2026). Finite-Variance Universality for the Typical Number of Nash Equilibria. Version 1.3, 18 December 2026. Not yet peer reviewed. See also `CITATION.cff`.
+Atashbar, T. (2026). *Finite-Variance Universality for the Typical Number of Nash Equilibria.* Version 1.3, 18 December 2026. https://doi.org/10.5281/zenodo.25362771 (all versions); https://github.com/tatashbar/finite-variance-universality-nash-equilibria. See `CITATION.cff`.
 
 ## How this work was carried out
 
